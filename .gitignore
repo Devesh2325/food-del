@@ -1,0 +1,4 @@
+backened/.env
+frontened/.env
+admin/.env
+node_modules/
